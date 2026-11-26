@@ -1,0 +1,6 @@
+{
+  "name": "CastLink Pro",
+  "description": "Cross-platform screen sharing and Miracast alternative for remote support with low-latency streaming and hardware acceleration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
