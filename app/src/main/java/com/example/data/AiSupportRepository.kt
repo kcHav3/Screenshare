@@ -12,22 +12,10 @@ import kotlinx.coroutines.withContext
 class AiSupportRepository {
     private val generativeModel: GenerativeModel? by lazy {
         try {
-            if (FirebaseApp.getApps(android.app.Application()).isNotEmpty() || hasFirebaseInitialized()) {
-                Firebase.ai.generativeModel("gemini-3.8-flash")
-            } else {
-                null
-            }
+            Firebase.ai.generativeModel("gemini-3.8-flash")
         } catch (e: Exception) {
             Log.e("AiSupportRepository", "Error initializing FirebaseAI model", e)
             null
-        }
-    }
-
-    private fun hasFirebaseInitialized(): Boolean {
-        return try {
-            FirebaseApp.getInstance() != null
-        } catch (_: Exception) {
-            false
         }
     }
 
